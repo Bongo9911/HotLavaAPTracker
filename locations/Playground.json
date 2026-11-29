@@ -23,31 +23,41 @@
                     {
                         "name": "Complete in under 0700",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Complete in under 0210",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "No Deaths",
                         "access_rules": [],
-                        "visibility_rules": ["no_deaths_stars_enabled"],
+                        "visibility_rules": [
+                            "no_deaths_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Grab the golden pin",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find the hidden G.A.T. comic",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -74,31 +84,41 @@
                     {
                         "name": "Complete in under 0800",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Complete in under 0245",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "No Deaths",
                         "access_rules": [],
-                        "visibility_rules": ["no_deaths_stars_enabled"],
+                        "visibility_rules": [
+                            "no_deaths_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Grab the golden pin",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find the hidden G.A.T. comic",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -113,7 +133,7 @@
             {
                 "name": "Bouncy Castle",
                 "access_rules": [
-                    "crouch"
+                    "crouch,trampolines"
                 ],
                 "sections": [
                     {
@@ -125,31 +145,41 @@
                     {
                         "name": "Complete in under 0430",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Complete in under 0145",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "No Deaths",
                         "access_rules": [],
-                        "visibility_rules": ["no_deaths_stars_enabled"],
+                        "visibility_rules": [
+                            "no_deaths_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Grab the golden pin",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find the hidden G.A.T. comic",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -176,31 +206,41 @@
                     {
                         "name": "Complete in under 0600",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Complete in under 0145",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "No Deaths",
                         "access_rules": [],
-                        "visibility_rules": ["no_deaths_stars_enabled"],
+                        "visibility_rules": [
+                            "no_deaths_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Grab the golden pin",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find the hidden G.A.T. comic",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -215,7 +255,7 @@
             {
                 "name": "Sports Day",
                 "access_rules": [
-                    "swing"
+                    "swing,trampolines"
                 ],
                 "sections": [
                     {
@@ -227,31 +267,41 @@
                     {
                         "name": "Complete in under 0140",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Complete in under 0110",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "No Deaths",
                         "access_rules": [],
-                        "visibility_rules": ["no_deaths_stars_enabled"],
+                        "visibility_rules": [
+                            "no_deaths_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Grab the golden pin",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find the hidden G.A.T. comic",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -278,31 +328,41 @@
                     {
                         "name": "Complete in under 0115",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Complete in under 0058",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Tag your sister",
                         "access_rules": [],
-                        "visibility_rules": ["challenge_stars_enabled"],
+                        "visibility_rules": [
+                            "challenge_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Grab the golden pin",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find the hidden G.A.T. comic",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -323,37 +383,59 @@
                     {
                         "name": "Recess",
                         "access_rules": [],
-                        "visibility_rules": ["buddy_stars_enabled"],
+                        "visibility_rules": [
+                            "buddy_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Big Kids Side",
-                        "access_rules": ["swing"],
-                        "visibility_rules": ["buddy_stars_enabled"],
+                        "access_rules": [
+                            "swing"
+                        ],
+                        "visibility_rules": [
+                            "buddy_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Bouncy Castle",
-                        "access_rules": ["crouch"],
-                        "visibility_rules": ["buddy_stars_enabled"],
+                        "access_rules": [
+                            "crouc,trampolinesh"
+                        ],
+                        "visibility_rules": [
+                            "buddy_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Back to Class",
-                        "access_rules": ["swing"],
-                        "visibility_rules": ["buddy_stars_enabled"],
+                        "access_rules": [
+                            "swing"
+                        ],
+                        "visibility_rules": [
+                            "buddy_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Sports Day",
-                        "access_rules": ["swing"],
-                        "visibility_rules": ["buddy_stars_enabled"],
+                        "access_rules": [
+                            "swing,trampolines"
+                        ],
+                        "visibility_rules": [
+                            "buddy_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Chase Buddy",
-                        "access_rules": ["swing"],
-                        "visibility_rules": ["chase_buddy_stars_enabled"],
+                        "access_rules": [
+                            "swing"
+                        ],
+                        "visibility_rules": [
+                            "chase_buddy_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -374,7 +456,9 @@
                     {
                         "name": "Find all the checkpoints using the Pogo Stick",
                         "access_rules": [],
-                        "visibility_rules": ["pogo_stars_enabled"],
+                        "visibility_rules": [
+                            "pogo_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -395,7 +479,9 @@
                     {
                         "name": "Find all the checkpoints using the Pogo Stick",
                         "access_rules": [],
-                        "visibility_rules": ["pogo_stars_enabled"],
+                        "visibility_rules": [
+                            "pogo_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -416,7 +502,9 @@
                     {
                         "name": "Get to the finish line",
                         "access_rules": [],
-                        "visibility_rules": ["tiny_toy_stars_enabled"],
+                        "visibility_rules": [
+                            "tiny_toy_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -437,7 +525,9 @@
                     {
                         "name": "Get to the finish line",
                         "access_rules": [],
-                        "visibility_rules": ["tiny_toy_stars_enabled"],
+                        "visibility_rules": [
+                            "tiny_toy_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -458,7 +548,9 @@
                     {
                         "name": "Find all the checkpoints using the Jetpack",
                         "access_rules": [],
-                        "visibility_rules": ["jetpack_stars_enabled"],
+                        "visibility_rules": [
+                            "jetpack_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -479,7 +571,9 @@
                     {
                         "name": "Complete the course",
                         "access_rules": [],
-                        "visibility_rules": ["chase_the_grade_stars_enabled"],
+                        "visibility_rules": [
+                            "chase_the_grade_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -500,7 +594,9 @@
                     {
                         "name": "Complete the course",
                         "access_rules": [],
-                        "visibility_rules": ["all_course_stars_enabled"],
+                        "visibility_rules": [
+                            "all_course_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],

@@ -1086,8 +1086,8 @@
                         "ref": "Basement/Race to the Summit/Find the hidden G.A.T. comic"
                     },
                     {
-                        "name": "Race to the Summit - Buddy Mode",
-                        "ref": "Basement/Buddy Mode/Race to the Summit"
+                        "name": "Race to the Summit - Teddy Mode",
+                        "ref": "Basement/Teddy Mode/Race to the Summit"
                     },
                     {
                         "name": "Lights Out - Complete the course",
@@ -1114,8 +1114,8 @@
                         "ref": "Basement/Lights Out/Find the hidden G.A.T. comic"
                     },
                     {
-                        "name": "Lights Out - Buddy Mode",
-                        "ref": "Basement/Buddy Mode/Lights Out"
+                        "name": "Lights Out - Teddy Mode",
+                        "ref": "Basement/Teddy Mode/Lights Out"
                     },
                     {
                         "name": "Temple Sprint - Complete the course",
@@ -1142,8 +1142,8 @@
                         "ref": "Basement/Temple Sprint/Find the hidden G.A.T. comic"
                     },
                     {
-                        "name": "Temple Sprint - Buddy Mode",
-                        "ref": "Basement/Buddy Mode/Temple Sprint"
+                        "name": "Temple Sprint - Teddy Mode",
+                        "ref": "Basement/Teddy Mode/Temple Sprint"
                     },
                     {
                         "name": "Fancy Footwork - Complete the course",
@@ -1170,8 +1170,8 @@
                         "ref": "Basement/Fancy Footwork/Find the hidden G.A.T. comic"
                     },
                     {
-                        "name": "Fancy Footwork - Buddy Mode",
-                        "ref": "Basement/Buddy Mode/Fancy Footwork"
+                        "name": "Fancy Footwork - Teddy Mode",
+                        "ref": "Basement/Teddy Mode/Fancy Footwork"
                     },
                     {
                         "name": "Minecart Carnage - Complete the course",
@@ -1198,8 +1198,8 @@
                         "ref": "Basement/Minecart Carnage/Find the hidden G.A.T. comic"
                     },
                     {
-                        "name": "Minecart Carnage - Buddy Mode",
-                        "ref": "Basement/Buddy Mode/Minecart Carnage"
+                        "name": "Minecart Carnage - Teddy Mode",
+                        "ref": "Basement/Teddy Mode/Minecart Carnage"
                     },
                     {
                         "name": "Chase The Meaning - Complete the course",
@@ -1227,7 +1227,7 @@
                     },
                     {
                         "name": "Chase The Meaning - Wild Teddy Chase",
-                        "ref": "Basement/Buddy Mode/Wild Teddy Chase"
+                        "ref": "Basement/Teddy Mode/Wild Teddy Chase"
                     },
                     {
                         "name": "Pogo Trial - Find all the checkpoints using the Pogo Stick",

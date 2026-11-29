@@ -23,31 +23,43 @@
                     {
                         "name": "Complete in under 0250",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Complete in under 0115",
-                        "access_rules": ["$special"],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "access_rules": [
+                            "$special"
+                        ],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "No Deaths",
                         "access_rules": [],
-                        "visibility_rules": ["no_deaths_stars_enabled"],
+                        "visibility_rules": [
+                            "no_deaths_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Grab the golden pin",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find the Mini Rocco",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -74,31 +86,43 @@
                     {
                         "name": "Complete in under 0220",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Complete in under 0045",
-                        "access_rules": ["$special"],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "access_rules": [
+                            "$special"
+                        ],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Spend less than 24 seconds on the ground",
                         "access_rules": [],
-                        "visibility_rules": ["challenge_stars_enabled"],
+                        "visibility_rules": [
+                            "challenge_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Grab the golden pin",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find the Mini Rocco",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -125,31 +149,43 @@
                     {
                         "name": "Complete in under 0420",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Complete in under 0120",
-                        "access_rules": ["$special"],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "access_rules": [
+                            "$special"
+                        ],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "No Deaths",
                         "access_rules": [],
-                        "visibility_rules": ["no_deaths_stars_enabled"],
+                        "visibility_rules": [
+                            "no_deaths_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find and open all the gas valves",
                         "access_rules": [],
-                        "visibility_rules": ["challenge_stars_enabled"],
+                        "visibility_rules": [
+                            "challenge_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find the Mini Rocco",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -176,31 +212,43 @@
                     {
                         "name": "Complete in under 0200",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Complete in under 0045",
-                        "access_rules": ["$special"],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "access_rules": [
+                            "$special"
+                        ],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find and open all the gas valves",
                         "access_rules": [],
-                        "visibility_rules": ["challenge_stars_enabled"],
+                        "visibility_rules": [
+                            "challenge_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Grab the golden pin",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find the Mini Rocco",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -227,31 +275,43 @@
                     {
                         "name": "Complete in under 0300",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Complete in under 0050",
-                        "access_rules": ["$special"],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "access_rules": [
+                            "$special"
+                        ],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find and open all the gas valves",
                         "access_rules": [],
-                        "visibility_rules": ["challenge_stars_enabled"],
+                        "visibility_rules": [
+                            "challenge_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Grab the golden pin",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "No Deaths",
                         "access_rules": [],
-                        "visibility_rules": ["no_deaths_stars_enabled"],
+                        "visibility_rules": [
+                            "no_deaths_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -278,31 +338,45 @@
                     {
                         "name": "Complete in under 0055",
                         "access_rules": [],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Complete in under 0035",
-                        "access_rules": ["boost_jump", "$slide_jump", "vault_jump"],
-                        "visibility_rules": ["time_stars_enabled"],
+                        "access_rules": [
+                            "boost_jump",
+                            "$slide_jump",
+                            "vault_jump"
+                        ],
+                        "visibility_rules": [
+                            "time_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Tag your sister",
                         "access_rules": [],
-                        "visibility_rules": ["challenge_stars_enabled"],
+                        "visibility_rules": [
+                            "challenge_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Grab the golden pin",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Find the Mini Rocco",
                         "access_rules": [],
-                        "visibility_rules": ["collectible_stars_enabled"],
+                        "visibility_rules": [
+                            "collectible_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -322,38 +396,62 @@
                 "sections": [
                     {
                         "name": "Arcade Action",
-                        "access_rules": ["climb,swing,crouch,wall_jump"],
-                        "visibility_rules": ["buddy_stars_enabled"],
+                        "access_rules": [
+                            "climb,swing,crouch,wall_jump"
+                        ],
+                        "visibility_rules": [
+                            "buddy_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Roccos Rumpus Room",
-                        "access_rules": ["climb,swing,crouch"],
-                        "visibility_rules": ["buddy_stars_enabled"],
+                        "access_rules": [
+                            "climb,swing,crouch"
+                        ],
+                        "visibility_rules": [
+                            "buddy_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Employees Only",
-                        "access_rules": ["climb,swing,crouch"],
-                        "visibility_rules": ["buddy_stars_enabled"],
+                        "access_rules": [
+                            "climb,swing,crouch"
+                        ],
+                        "visibility_rules": [
+                            "buddy_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Storage Room Spree",
-                        "access_rules": ["climb,swing"],
-                        "visibility_rules": ["buddy_stars_enabled"],
+                        "access_rules": [
+                            "climb,swing"
+                        ],
+                        "visibility_rules": [
+                            "buddy_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Birthday Blowout",
-                        "access_rules": ["climb,swing,crouch"],
-                        "visibility_rules": ["buddy_stars_enabled"],
+                        "access_rules": [
+                            "climb,swing,crouch"
+                        ],
+                        "visibility_rules": [
+                            "buddy_stars_enabled"
+                        ],
                         "item_count": 1
                     },
                     {
                         "name": "Wheres Buddy",
-                        "access_rules": ["climb,swing,crouch"],
-                        "visibility_rules": ["chase_buddy_stars_enabled"],
+                        "access_rules": [
+                            "climb,swing,crouch"
+                        ],
+                        "visibility_rules": [
+                            "chase_buddy_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -374,7 +472,9 @@
                     {
                         "name": "Find all the checkpoints using the Pogo Stick",
                         "access_rules": [],
-                        "visibility_rules": ["pogo_stars_enabled"],
+                        "visibility_rules": [
+                            "pogo_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -395,7 +495,9 @@
                     {
                         "name": "Find all the checkpoints using the Pogo Stick",
                         "access_rules": [],
-                        "visibility_rules": ["pogo_stars_enabled"],
+                        "visibility_rules": [
+                            "pogo_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -416,7 +518,9 @@
                     {
                         "name": "Get to the finish line",
                         "access_rules": [],
-                        "visibility_rules": ["tiny_toy_stars_enabled"],
+                        "visibility_rules": [
+                            "tiny_toy_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -437,7 +541,9 @@
                     {
                         "name": "Get to the finish line",
                         "access_rules": [],
-                        "visibility_rules": ["tiny_toy_stars_enabled"],
+                        "visibility_rules": [
+                            "tiny_toy_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -458,7 +564,9 @@
                     {
                         "name": "Find all the checkpoints using the Jetpack",
                         "access_rules": [],
-                        "visibility_rules": ["jetpack_stars_enabled"],
+                        "visibility_rules": [
+                            "jetpack_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],
@@ -479,7 +587,9 @@
                     {
                         "name": "Complete the course",
                         "access_rules": [],
-                        "visibility_rules": ["all_course_stars_enabled"],
+                        "visibility_rules": [
+                            "all_course_stars_enabled"
+                        ],
                         "item_count": 1
                     }
                 ],

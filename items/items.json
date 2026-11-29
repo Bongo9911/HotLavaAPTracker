@@ -112,6 +112,14 @@
         "codes": "wind_tunnels"
     },
     {
+        "name": "Trampolines",
+        "type": "toggle",
+        "img": "images/items/Abilities/Standard/Trampolines.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "trampolines"
+    },
+    {
         "name": "Double Jump",
         "type": "toggle",
         "img": "images/items/Abilities/Special/Double Jump.png",

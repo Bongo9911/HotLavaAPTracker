@@ -1,5 +1,8 @@
 {
     "workspace.library": [
         "dev"
+    ],
+    "diagnostics.globals": [
+        "buddy"
     ]
 }

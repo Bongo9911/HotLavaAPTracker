@@ -15,8 +15,8 @@
                         "h_alignment": "left",
                         "item_h_alignment": "center",
                         "item_v_alignment": "center",
-                        "item_height": 50,
-                        "item_width": 50,
+                        "item_height": 75,
+                        "item_width": 75,
                         "rows": [
                             [
                                 "gym_class",
@@ -38,12 +38,13 @@
                             ],
                             [
                                 "crouch",
+                                "grab",
+                                "climb",
+                                "swing",
                                 "surf",
                                 "wall_jump",
                                 "wind_tunnels",
-                                "grab",
-                                "climb",
-                                "swing"
+                                "trampolines"
                             ]
                         ]
                     }
@@ -67,14 +68,16 @@
                         "h_alignment": "left",
                         "item_h_alignment": "center",
                         "item_v_alignment": "center",
-                        "item_height": 36,
-                        "item_width": 36,
+                        "item_height": 75,
+                        "item_width": 75,
                         "rows": [
                             [
                                 "gym_class",
                                 "playground",
                                 "school",
-                                "wholesale",
+                                "wholesale"
+                            ],
+                            [
                                 "master_class",
                                 "basement",
                                 "roccos_arcade"
@@ -83,19 +86,24 @@
                                 "double_jump",
                                 "boost_jump",
                                 "slide_jump",
-                                "vault_jump",
+                                "vault_jump"
+                            ],
+                            [
                                 "pogo",
                                 "tiny_toy",
                                 "jetpack"
                             ],
                             [
                                 "crouch",
-                                "surf",
-                                "wall_jump",
-                                "wind_tunnels",
                                 "grab",
                                 "climb",
                                 "swing"
+                            ],
+                            [
+                                "surf",
+                                "wall_jump",
+                                "wind_tunnels",
+                                "trampolines"
                             ]
                         ]
                     }
