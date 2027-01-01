@@ -38,6 +38,9 @@
                 "access_rules": [
                     " "
                 ],
+                "visibility_rules": [
+                    "gym_class_enabled"
+                ],
                 "sections": [
                     {
                         "name": "Gym Jam - Complete the course",
@@ -239,6 +242,9 @@
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
+                ],
+                "visibility_rules": [
+                    "playground_enabled"
                 ],
                 "sections": [
                     {
@@ -454,6 +460,9 @@
                 "access_rules": [
                     " "
                 ],
+                "visibility_rules": [
+                    "school_enabled"
+                ],
                 "sections": [
                     {
                         "name": "ABCs and 123s - Complete the course",
@@ -667,6 +676,9 @@
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
+                ],
+                "visibility_rules": [
+                    "wholesale_enabled"
                 ],
                 "sections": [
                     {
@@ -882,6 +894,9 @@
                 "access_rules": [
                     " "
                 ],
+                "visibility_rules": [
+                    "master_class_enabled"
+                ],
                 "sections": [
                     {
                         "name": "Air Control Mastery - Complete the course",
@@ -1059,6 +1074,9 @@
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
+                ],
+                "visibility_rules": [
+                    "basement_enabled"
                 ],
                 "sections": [
                     {
@@ -1261,6 +1279,9 @@
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
+                ],
+                "visibility_rules": [
+                    "roccos_arcade_enabled"
                 ],
                 "sections": [
                     {

@@ -228,9 +228,7 @@ function onClear(slot_data)
     PLAYER_ID = Archipelago.PlayerNumber or -1
     TEAM_NUMBER = Archipelago.TeamNumber or 0
     SLOT_DATA = slot_data
-    -- if Tracker:FindObjectForCode("autofill_settings").Active == true then
-    --     autoFill(slot_data)
-    -- end
+    ApplySlotDataSettings(slot_data)
     -- print(PLAYER_ID, TEAM_NUMBER)
     if Archipelago.PlayerNumber > -1 then
         if #ALL_LOCATIONS > 0 then
@@ -250,6 +248,59 @@ function onClear(slot_data)
     end
     ScriptHost:AddOnFrameHandler("load handler", OnFrameHandler)
     MANUAL_CHECKED = true
+end
+
+-- slot_data option name -> settings item code (see items/settings.json)
+SLOT_DATA_SETTINGS = {
+    enable_time_stars = "time_stars_enabled",
+    enable_no_deaths_stars = "no_deaths_stars_enabled",
+    enable_collectible_stars = "collectible_stars_enabled",
+    enable_challenge_stars = "challenge_stars_enabled",
+    enable_pogo_stars = "pogo_stars_enabled",
+    enable_tiny_toy_stars = "tiny_toy_stars_enabled",
+    enable_jetpack_stars = "jetpack_stars_enabled",
+    enable_chase_the_grade_stars = "chase_the_grade_stars_enabled",
+    enable_all_course_stars = "all_course_stars_enabled",
+    enable_buddy_stars = "buddy_stars_enabled",
+    enable_buddy_chase_stars = "chase_buddy_stars_enabled",
+}
+
+ALL_WORLD_KEYS = {
+    "gym_class", "playground", "school", "wholesale", "master_class", "basement", "roccos_arcade",
+}
+
+-- Sets the settings toggles from the options the player generated with.
+-- Options missing from slot_data (e.g. older apworld) leave the toggle as-is.
+function ApplySlotDataSettings(slot_data)
+    if type(slot_data) ~= "table" then
+        return
+    end
+    for option_name, code in pairs(SLOT_DATA_SETTINGS) do
+        local value = slot_data[option_name]
+        if value ~= nil then
+            local obj = Tracker:FindObjectForCode(code)
+            if obj then
+                obj.Active = (value == true or (tonumber(value) or 0) ~= 0)
+            else
+                print(string.format("ApplySlotDataSettings: no object for code %s", code))
+            end
+        end
+    end
+
+    -- enabled_worlds is a list of option keys, e.g. {"gym_class", "master_class"}
+    local enabled_worlds = slot_data["enabled_worlds"]
+    if type(enabled_worlds) == "table" then
+        local enabled = {}
+        for _, world_key in pairs(enabled_worlds) do
+            enabled[world_key] = true
+        end
+        for _, world_key in ipairs(ALL_WORLD_KEYS) do
+            local obj = Tracker:FindObjectForCode(world_key .. "_enabled")
+            if obj then
+                obj.Active = enabled[world_key] == true
+            end
+        end
+    end
 end
 
 function onItem(index, item_id, item_name, player_number)

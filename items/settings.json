@@ -76,5 +76,54 @@
     "initial_active_state": false,
     "img": "/images/settings/Trophy.png",
     "codes": "all_course_stars_enabled"
+  },
+  {
+    "name": "Gym Class Enabled",
+    "type": "toggle",
+    "initial_active_state": true,
+    "img": "/images/items/Worlds/Gym Class.png",
+    "codes": "gym_class_enabled"
+  },
+  {
+    "name": "Playground Enabled",
+    "type": "toggle",
+    "initial_active_state": true,
+    "img": "/images/items/Worlds/Playground.png",
+    "codes": "playground_enabled"
+  },
+  {
+    "name": "School Enabled",
+    "type": "toggle",
+    "initial_active_state": true,
+    "img": "/images/items/Worlds/School.png",
+    "codes": "school_enabled"
+  },
+  {
+    "name": "Wholesale Enabled",
+    "type": "toggle",
+    "initial_active_state": true,
+    "img": "/images/items/Worlds/Wholesale.png",
+    "codes": "wholesale_enabled"
+  },
+  {
+    "name": "Master Class Enabled",
+    "type": "toggle",
+    "initial_active_state": true,
+    "img": "/images/items/Worlds/Master Class.png",
+    "codes": "master_class_enabled"
+  },
+  {
+    "name": "Basement Enabled",
+    "type": "toggle",
+    "initial_active_state": true,
+    "img": "/images/items/Worlds/Basement.png",
+    "codes": "basement_enabled"
+  },
+  {
+    "name": "Rocco's Arcade Enabled",
+    "type": "toggle",
+    "initial_active_state": true,
+    "img": "/images/items/Worlds/Roccos Arcade.png",
+    "codes": "roccos_arcade_enabled"
   }
 ]

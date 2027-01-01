@@ -7,6 +7,9 @@
         "access_rules": [
             "basement"
         ],
+        "visibility_rules": [
+            "basement_enabled"
+        ],
         "children": [
             {
                 "name": "Race to the Summit",

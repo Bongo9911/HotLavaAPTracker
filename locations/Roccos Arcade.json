@@ -7,6 +7,9 @@
         "access_rules": [
             "roccos_arcade"
         ],
+        "visibility_rules": [
+            "roccos_arcade_enabled"
+        ],
         "children": [
             {
                 "name": "Arcade Action",

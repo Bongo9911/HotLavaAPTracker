@@ -7,6 +7,9 @@
         "access_rules": [
             "playground"
         ],
+        "visibility_rules": [
+            "playground_enabled"
+        ],
         "children": [
             {
                 "name": "Recess",

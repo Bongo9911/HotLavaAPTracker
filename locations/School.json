@@ -7,6 +7,9 @@
         "access_rules": [
             "school"
         ],
+        "visibility_rules": [
+            "school_enabled"
+        ],
         "children": [
             {
                 "name": "ABCs and 123s",

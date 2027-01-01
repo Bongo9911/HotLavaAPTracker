@@ -7,6 +7,9 @@
         "access_rules": [
             "master_class"
         ],
+        "visibility_rules": [
+            "master_class_enabled"
+        ],
         "children": [
             {
                 "name": "Air Control Mastery",

@@ -31,6 +31,15 @@
                                 "jetpack_stars_enabled",
                                 "chase_the_grade_stars_enabled",
                                 "all_course_stars_enabled"
+                            ],
+                            [
+                                "gym_class_enabled",
+                                "playground_enabled",
+                                "school_enabled",
+                                "wholesale_enabled",
+                                "master_class_enabled",
+                                "basement_enabled",
+                                "roccos_arcade_enabled"
                             ]
                         ]
                     }

@@ -7,11 +7,14 @@
         "access_rules": [
             "gym_class"
         ],
+        "visibility_rules": [
+            "gym_class_enabled"
+        ],
         "children": [
             {
                 "name": "Gym Jam",
                 "access_rules": [
-                    "climb,swing,wall_jump"
+                    "climb,swing,wall_jump,trampolines"
                 ],
                 "sections": [
                     {
@@ -526,7 +529,7 @@
             {
                 "name": "All Course Marathon",
                 "access_rules": [
-                    "climb,swing,wall_jump,surf"
+                    "climb,swing,wall_jump,trampolines,surf"
                 ],
                 "sections": [
                     {
